@@ -1,13 +1,4 @@
-# YumiUI (`main.lua`)
-
-Biblioteca de UI para Roblox (Luau) com visual Fluent, abas em pílula, cards de status, temas e botão flutuante para abrir/fechar a janela.
-
-## O que mudou nesta versão (1.2.0)
-
-- **Janela com tamanho fixo 525 × 385.** Não dá pra mudar por opção; só pelo botão de redimensionar no canto inferior direito. O botão de maximizar foi removido por isso. Em telas muito pequenas a janela encolhe só o necessário pra caber.
-- **Ícones do `icons.json`** usados em toda a UI (abas, cards, botões, notificações e botão flutuante), com apelidos para os nomes novos do lucide (veja a seção 8).
-- **Botão de abrir/fechar aceita imagem e texto** e os dois **cobrem o botão inteiro**.
-- Novo método `Window:SetFloatingButton(...)` para trocar imagem/texto depois de criar a janela.
+# YumiUI 
 
 ---
 
